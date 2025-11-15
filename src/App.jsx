@@ -1,0 +1,1 @@
+// App.jsx placeholder (complete code should be pasted by user)
